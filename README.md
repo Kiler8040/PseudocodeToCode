@@ -6,7 +6,7 @@ An AI powered tool that helps junior programmers bridge the gap between an idea 
 
 
 
-\## Why this project?
+## Why this project?
 
 
 
@@ -22,7 +22,7 @@ The goal is not to replace problem-solving, but to help learners connect algorit
 
 
 
-\## How it works
+## How it works
 
 
 
@@ -40,7 +40,7 @@ No predefined pseudocode syntax is required. The original instructions remain vi
 
 
 
-\### Example
+### Example
 
 
 
@@ -66,29 +66,28 @@ Otherwise, print "Small".
 
 ```python
 
-\# Ask the user for a number.
+# Ask the user for a number.
 
 number = int(input("Enter a number: "))
 
 
-
-\# If the number is greater than 10, print "Big".
+# If the number is greater than 10, print "Big".
 
 if number > 10:
 
-&#x20;   print("Big")
+	print("Big")
 
-\# Otherwise, print "Small".
+# Otherwise, print "Small".
 
 else:
 
-&#x20;   print("Small")
+	print("Small")
 
 ```
 
 
 
-\## Project goals
+## Project goals
 
 
 
@@ -104,7 +103,7 @@ else:
 
 
 
-\## Initial scope
+## Initial scope
 
 
 
@@ -124,7 +123,7 @@ The first prototype will focus on fundamental Python concepts:
 
 
 
-\## Project status
+## Project status
 
 
 
@@ -132,7 +131,7 @@ This project is currently in the planning and development stage as a personal le
 
 
 
-\## Core principle
+## Core principle
 
 
 
